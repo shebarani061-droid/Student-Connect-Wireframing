@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Connect - Low Fidelity Wireframe</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><strong>STUDENT CONNECT</strong><small>LOW-FIDELITY MOBILE WIREFRAME</small></div>
+    <span class="tag">PROTOTYPE</span>
+  </header>
+
+  <main class="workspace">
+    <section class="intro">
+      <p class="eyebrow">MOBILE APP CONCEPT</p>
+      <h1>Student Connect</h1>
+      <p>A simple student app concept to view courses, assignments and profile details.</p>
+      <div class="screen-count">SCREEN <strong id="screenNumber">01</strong> / 05</div>
+    </section>
+
+    <section class="phone-area">
+      <div class="phone">
+        <div class="phone-status"><span>9:41</span><span>● ● ● ▰</span></div>
+        <div class="appbar">
+          <button class="back hidden" id="backBtn" aria-label="Go back">←</button>
+          <span id="appTitle">Welcome</span>
+          <span class="menu-mark">⋮</span>
+        </div>
+        <div class="screen" id="screen"></div>
+        <nav class="bottom-nav" aria-label="Main navigation">
+          <button data-screen="home" class="nav-item active">⌂<small>Home</small></button>
+          <button data-screen="courses" class="nav-item">▤<small>Courses</small></button>
+          <button data-screen="tasks" class="nav-item">☷<small>Tasks</small></button>
+          <button data-screen="profile" class="nav-item">○<small>Profile</small></button>
+        </nav>
+      </div>
+      <p class="hint">Click the outlined buttons inside the phone to explore the prototype.</p>
+    </section>
+
+    <aside class="notes">
+      <h2>Design notes</h2>
+      <div class="note-card"><b>01 · Purpose</b><p>Help students find their learning information in one place.</p></div>
+      <div class="note-card"><b>02 · Design style</b><p>Low-fidelity grayscale blocks, simple labels and clear navigation.</p></div>
+      <div class="note-card"><b>03 · Main flow</b><p>Welcome → Home → Courses / Tasks / Profile.</p></div>
+      <div class="note-card"><b>04 · Usability</b><p>Keep important actions visible and reduce the number of steps.</p></div>
+    </aside>
+  </main>
+  <footer>Student Connect · Wireframing assignment · Built with HTML, CSS and JavaScript</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

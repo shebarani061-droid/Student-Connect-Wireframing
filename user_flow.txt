@@ -1,0 +1,21 @@
+STUDENT CONNECT - USER FLOW
+
+                 [START]
+                    |
+             [WELCOME / LOGIN]
+                    |
+                [HOME]
+          _________|_________
+         |         |         |
+      [COURSES]  [TASKS]  [PROFILE]
+         |         |         |
+      View list  View due  View student
+      & progress  dates     information
+         |         |         |
+         +---------+---------+
+                    |
+               [BACK HOME]
+                    |
+                  [END]
+
+Primary navigation: Home | Courses | Tasks | Profile
